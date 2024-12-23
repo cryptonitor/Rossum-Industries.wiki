@@ -12,3 +12,7 @@ Demoulation: DisEngagingMinstralObstinentUnderlyingLastingAncilliaryTransientIfO
 
 On the brainstem: gatewayprinciples let us dampen preemptively and activate selfmodulation along aspects as mentioned above. 
 You dont need a voltagepotential along that specific nerverpath if you have a hundred other pathways that are fully loaded and ready to get wrecked: Use it or lose it principles of neural plasticity shows the way.
+
+
+Cellular agency and enableent of adpative/evolutionary capabilities: 
+Inticing signallingchannels on cellural levels which indirectly pokes at the cellformations to redefine operational/structural paradigms
